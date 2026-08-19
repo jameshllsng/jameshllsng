@@ -10,13 +10,18 @@ I’m also pursuing a degree in **Systems Analysis and Development**, expanding 
 
 My main development interests are focused on:
 
+* **Back-end development** with Java and C#
+* **Java fundamentals and Object-Oriented Programming**
+* **Spring Boot**, currently studying REST APIs, application architecture, and database integration
 * **Front-end development** with HTML, CSS, and JavaScript
-* **Web application development** with PHP, MySQL, and PostgreSQL
 * **Automation and scripting** with Python
-* **Back-end development** with C# and ASP.NET
+* **Database development** with MySQL and PostgreSQL
+* **Web development** with ASP.NET
 * **Game development** with C# and Unity
 
-I use **Python** to create automation scripts, productivity tools, Discord bots, and solutions that simplify repetitive tasks. I have also used Python in academic projects, including the development of a game for college.
+I’m currently strengthening my knowledge of **Java** and learning **Spring Boot**, with a focus on understanding REST APIs, HTTP, layered application architecture, object-oriented programming, database persistence, and the development of modern back-end applications.
+
+With **Python**, I create automation scripts, productivity tools, Discord bots, and solutions that simplify repetitive tasks. I have also used Python in academic projects and personal development experiments.
 
 With **C#**, I have experience building web applications using **ASP.NET**, working with concepts such as MVC, Razor Pages, object-oriented programming, and database integration.
 
@@ -26,12 +31,14 @@ I also use **C# with Unity**, where I have been developing a tactical first-pers
 
 Beyond programming, I enjoy exploring:
 
+* Back-end development
+* Java and the Spring ecosystem
+* REST APIs and web application architecture
 * IT infrastructure and networking
 * Process automation
 * System organization
 * UI and UX
 * Databases
-* Web application architecture
 * Game development
 * The connection between infrastructure and software development
 
@@ -42,10 +49,11 @@ Beyond programming, I enjoy exploring:
 ## 🛠️ Technologies and Tools
 
 <div style="display: inline-block"><br>
+  <img align="center" alt="James-Java" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg">
+  <img align="center" alt="James-Spring" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg">
   <img align="center" alt="James-HTML" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg">
   <img align="center" alt="James-CSS" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg">
   <img align="center" alt="James-JavaScript" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg">
-  <img align="center" alt="James-PHP" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg">
   <img align="center" alt="James-MySQL" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg">
   <img align="center" alt="James-PostgreSQL" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg">
   <img align="center" alt="James-Python" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg">

@@ -15,8 +15,7 @@ My main development interests are focused on:
 * **Spring Boot**, currently studying REST APIs, application architecture, and database integration
 * **Front-end development** with HTML, CSS, and JavaScript
 * **Automation and scripting** with Python
-* **Database development** with MySQL and PostgreSQL
-* **Web development** with ASP.NET
+* **Database development** with MySQL, PostgreSQL and SQLServer
 * **Game development** with C# and Unity
 
 I’m currently strengthening my knowledge of **Java** and learning **Spring Boot**, with a focus on understanding REST APIs, HTTP, layered application architecture, object-oriented programming, database persistence, and the development of modern back-end applications.

@@ -2,46 +2,86 @@
 
 Hello! I’m **Luís Miguel**, but most people know me as **James**.
 
-I currently work as an **IT Assistant**, supporting real-world corporate environments through technical support, infrastructure maintenance, network administration, user management, hardware troubleshooting, and system configuration.
+I currently work as an **IT Assistant**, with hands-on experience in corporate IT environments involving technical support, infrastructure, networking, Windows and Linux systems, automation, databases, and system administration.
 
-I’m also pursuing a degree in **Systems Analysis and Development**, expanding my experience beyond infrastructure and strengthening my skills in software development.
+I’m also pursuing a degree in **Systems Analysis and Development** and currently focusing my studies and personal projects on **software development**, especially **Java back-end development and the Spring ecosystem**.
 
-## 💻 Development
+## ☕ Development
 
-My main development interests are focused on:
+My main focus today is **Java and back-end development**, working on projects and studying concepts such as:
 
-* **Back-end development** with Java and C#
-* **Java fundamentals and Object-Oriented Programming**
-* **Spring Boot**, currently studying REST APIs, application architecture, and database integration
-* **Front-end development** with HTML, CSS, and JavaScript
-* **Automation and scripting** with Python
-* **Database development** with MySQL, PostgreSQL and SQLServer
-* **Game development** with C# and Unity
+- **Java** and Object-Oriented Programming
+- **Spring Boot**
+- **Spring MVC**
+- **Spring Data JPA**
+- **REST APIs**
+- **HTTP and web application architecture**
+- **Layered application architecture**
+- **Business rules and service layers**
+- **Database persistence and relational databases**
+- **Validation and exception handling**
+- **Maven**
+- **Git and GitHub**
 
-I’m currently strengthening my knowledge of **Java** and learning **Spring Boot**, with a focus on understanding REST APIs, HTTP, layered application architecture, object-oriented programming, database persistence, and the development of modern back-end applications.
+I’m currently strengthening my understanding of how complete back-end applications are structured, focusing not only on frameworks, but also on the concepts behind them, including application architecture, data flow, persistence, maintainability, and separation of responsibilities.
 
-With **Python**, I create automation scripts, productivity tools, Discord bots, and solutions that simplify repetitive tasks. I have also used Python in academic projects and personal development experiments.
+I work mainly with **PostgreSQL, MySQL and SQL Server**, using relational databases in personal, academic, and development projects.
 
-With **C#**, I have experience building web applications using **ASP.NET**, working with concepts such as MVC, Razor Pages, object-oriented programming, and database integration.
+## 🐍 Python & Automation
 
-I also use **C# with Unity**, where I have been developing a tactical first-person game while studying gameplay programming, player movement, artificial intelligence, interactions, and game-system architecture.
+With **Python**, I develop automation scripts, bots, integrations, productivity tools, and solutions designed to reduce repetitive tasks and improve workflows.
+
+I also have experience working with APIs, data processing, PostgreSQL, and automation platforms in professional and personal projects.
+
+## 💻 C# and .NET
+
+I have experience with **C#** and the **.NET ecosystem**, including:
+
+- Object-Oriented Programming
+- ASP.NET
+- MVC
+- Razor Pages
+- Database integration
+- Web application development
+
+Although my current professional development focus is centered on **Java and Spring**, C# remains part of my technical background and personal projects.
+
+## 🎮 Game Development
+
+I’m also developing **my own tactical first-person game using C# and Unity** as a long-term personal project.
+
+Through this project, I’m studying and implementing concepts related to:
+
+- Gameplay programming
+- Player movement
+- Interaction systems
+- Artificial intelligence
+- Game architecture
+- Game mechanics
+- Modular systems
+- State management
+
+Game development is one of my personal interests and also gives me the opportunity to solve different kinds of programming and architecture challenges outside traditional web development.
 
 ## 🧠 What I’m Interested In
 
-Beyond programming, I enjoy exploring:
+My main areas of interest are:
 
-* Back-end development
-* Java and the Spring ecosystem
-* REST APIs and web application architecture
-* IT infrastructure and networking
-* Process automation
-* System organization
-* UI and UX
-* Databases
-* Game development
-* The connection between infrastructure and software development
+- Java
+- Spring Boot
+- Back-end Development
+- REST APIs
+- Software Architecture
+- Databases
+- Automation
+- Linux
+- Docker
+- Networking
+- Infrastructure
+- Full Stack Development
+- Game Development
 
-🖤 I’m passionate about technology, automation, problem-solving, and creating solutions that make people’s lives and workflows easier.
+🖤 I enjoy understanding how systems work, solving technical problems, automating processes, and turning ideas into useful software.
 
 ---
 

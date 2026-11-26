@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Luis Miguel Sandrin - underground terminal interface</title>
+  <desc id="desc">An animated cyberpunk Linux terminal banner in neon green, cyan, and purple.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#05070c"/><stop offset=".55" stop-color="#0a1020"/><stop offset="1" stop-color="#12071d"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="0" x2="1">
+      <stop stop-color="#60ffb1"/><stop offset=".5" stop-color="#00e5ff"/><stop offset="1" stop-color="#ce6cff"/>
+    </linearGradient>
+    <filter id="glow" x="-25%" y="-40%" width="150%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#00e5ff" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+    <clipPath id="screen"><rect x="26" y="25" width="1148" height="270" rx="16"/></clipPath>
+  </defs>
+  <rect width="1200" height="320" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#grid)"/>
+  <g opacity=".25" stroke="#ce6cff" stroke-width="2">
+    <path d="M0 70H350L402 122H740"/><path d="M1200 250H875L810 185H570"/>
+  </g>
+  <rect x="26" y="25" width="1148" height="270" rx="16" fill="#04070d" fill-opacity=".78" stroke="url(#neon)" stroke-width="2"/>
+  <g clip-path="url(#screen)">
+    <rect x="26" y="25" width="1148" height="270" fill="#0dff9f" opacity=".035">
+      <animate attributeName="y" values="25;295;25" dur="3.6s" repeatCount="indefinite"/>
+    </rect>
+    <g font-family="monospace" font-size="18" fill="#8cffe0">
+      <text x="64" y="70">root@jameshllsng:~$</text>
+      <text x="64" y="105" fill="#d5f8ff">./identity --load</text>
+    </g>
+    <g filter="url(#glow)">
+      <text x="64" y="165" font-family="monospace" font-size="43" font-weight="700" fill="url(#neon)">LUIS MIGUEL SANDRIN</text>
+      <path d="M64 188H875" stroke="url(#neon)" stroke-width="3"><animate attributeName="stroke-dasharray" values="0 811;811 0;0 811" dur="5s" repeatCount="indefinite"/></path>
+    </g>
+    <text x="64" y="230" font-family="monospace" font-size="20" fill="#a8b8d9">IT PROFESSIONAL  //  BACKEND SYSTEMS  //  AUTOMATION</text>
+    <text x="64" y="266" font-family="monospace" font-size="16" fill="#66ffae">[ ONLINE ]  Linux terminal / cyberpunk interface / Brazil</text>
+    <rect x="1083" y="56" width="42" height="42" rx="8" fill="#60ffb1" opacity=".13" stroke="#60ffb1"/>
+    <path d="M1096 69l15 8-15 8M1116 88h14" fill="none" stroke="#60ffb1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <rect x="26" y="25" width="1148" height="270" rx="16" fill="none" stroke="#00e5ff" stroke-opacity=".4">
+    <animate attributeName="stroke-opacity" values=".2;.9;.2" dur="2.4s" repeatCount="indefinite"/>
+  </rect>
+</svg>

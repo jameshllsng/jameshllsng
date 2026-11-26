@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-labelledby="title">
+  <title id="title">Technology stack: Java, Spring Boot, TypeScript, NestJS, PostgreSQL, Docker, Linux, and Git</title>
+  <defs>
+    <filter id="g" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <linearGradient id="p" x1="0" x2="1"><stop stop-color="#60ffb1"/><stop offset="1" stop-color="#00e5ff"/></linearGradient>
+  </defs>
+  <rect width="1200" height="230" rx="16" fill="#070b14"/>
+  <text x="45" y="48" font-family="monospace" font-size="19" fill="#9eafd1">SYSTEM MODULES / SELECTED STACK</text>
+  <g font-family="monospace" font-size="20" font-weight="700" filter="url(#g)">
+    <g transform="translate(45 76)"><rect width="195" height="50" rx="9" fill="#10241f" stroke="#60ffb1"/><text x="23" y="32" fill="#92ffc8">JAVA</text></g>
+    <g transform="translate(258 76)"><rect width="235" height="50" rx="9" fill="#10241f" stroke="#60ffb1"/><text x="23" y="32" fill="#92ffc8">SPRING BOOT</text></g>
+    <g transform="translate(511 76)"><rect width="245" height="50" rx="9" fill="#0c2030" stroke="#00e5ff"/><text x="23" y="32" fill="#8beeff">TYPESCRIPT</text></g>
+    <g transform="translate(774 76)"><rect width="195" height="50" rx="9" fill="#0c2030" stroke="#00e5ff"/><text x="23" y="32" fill="#8beeff">NESTJS</text></g>
+    <g transform="translate(987 76)"><rect width="168" height="50" rx="9" fill="#1d1230" stroke="#ce6cff"/><text x="23" y="32" fill="#e3b4ff">SQL</text></g>
+    <g transform="translate(45 146)"><rect width="205" height="50" rx="9" fill="#1d1230" stroke="#ce6cff"/><text x="23" y="32" fill="#e3b4ff">POSTGRES</text></g>
+    <g transform="translate(268 146)"><rect width="185" height="50" rx="9" fill="#10241f" stroke="#60ffb1"/><text x="23" y="32" fill="#92ffc8">DOCKER</text></g>
+    <g transform="translate(471 146)"><rect width="170" height="50" rx="9" fill="#0c2030" stroke="#00e5ff"/><text x="23" y="32" fill="#8beeff">LINUX</text></g>
+    <g transform="translate(659 146)"><rect width="150" height="50" rx="9" fill="#1d1230" stroke="#ce6cff"/><text x="23" y="32" fill="#e3b4ff">GIT</text></g>
+    <g transform="translate(827 146)"><rect width="328" height="50" rx="9" fill="#10241f" stroke="url(#p)"/><text x="23" y="32" fill="#d3fff0">AUTOMATION</text></g>
+  </g>
+  <path d="M45 61H1155" stroke="#00e5ff" stroke-opacity=".3"><animate attributeName="stroke-opacity" values=".1;.9;.1" dur="2s" repeatCount="indefinite"/></path>
+</svg>
